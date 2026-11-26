@@ -1,6 +1,6 @@
 site_name: Railway OCS Engineering Reference
 site_description: Open engineering notes and standards checklists for 25 kV / 27.5 kV electrified railway overhead contact systems (OCS).
-site_url: https://railway-ocs-reference.readthedocs.io/
+site_url: https://railway-ocs-reference.readthedocs.io/en/latest/
 theme:
   name: readthedocs
 nav:
