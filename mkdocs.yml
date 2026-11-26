@@ -1,0 +1,11 @@
+site_name: Railway OCS Engineering Reference
+site_description: Open engineering notes and standards checklists for 25 kV / 27.5 kV electrified railway overhead contact systems (OCS).
+site_url: https://railway-ocs-reference.readthedocs.io/
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - Creepage Distance (IEC TS 60815-2): creepage-distance.md
+  - Contact Wire Geometry (EN 50367): contact-wire-geometry.md
+  - 27.5 kV Disconnector Maintenance: disconnector-maintenance.md
+  - Traction EMC Essentials (EN 50122-1): traction-emc.md

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Wire Height &amp; Stagger Limits by Speed Class</title>
+  <meta name="description" content="Engineering reference on overhead contact wire height, lateral stagger, EN 50367 mean contact force targets, EN 50149 wire sections, and IEC 62917 groove profiles.">
+  <link rel="canonical" href="https://showhoo.github.io/railway-ocs-reference/contact-wire-geometry.html">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">Railway OCS Engineering Reference</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Calculators &amp; Index</a>
+        <a href="creepage-distance.html">Creepage Distance</a>
+        <a href="contact-wire-geometry.html" aria-current="page">Height &amp; Stagger</a>
+        <a href="disconnector-maintenance.html">27.5 kV Disconnectors</a>
+        <a href="traction-emc.html">Traction EMC</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">OCS GEOMETRY · EN 50367 / EN 50149 / IEC 62917</span>
+      <h1>Contact Wire Height &amp; Stagger Limits by Speed Class</h1>
+      <p class="lead">Balancing mechanical and electrical clearances beneath the wire, pantograph collector strip wear, and quadratic dynamic contact force targets.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <article class="article-body">
+      <h2>1. Dual Constraints on Contact Wire Height</h2>
+      <ul>
+        <li><strong>Minimum height:</strong> Fixed by rolling stock gauges, road vehicle clearance at level crossings, trackside staff safety, and electrical air clearance at traction voltage.</li>
+        <li><strong>Maximum height:</strong> Bounded by the pantograph's active working extension envelope with reserve for collector strip wear and dynamic uplift.</li>
+      </ul>
+
+      <h2>2. Stagger &amp; Registration Control</h2>
+      <p>Stagger intentionally offsets the contact wire laterally between consecutive supports so the pantograph collector strip wears evenly rather than grooving along one line. Registration points implement stagger using steady arms arranged in pull-off or push-up configurations.</p>
+
+      <h2>3. Speed-Dependent Force &amp; Conductor Standards</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Standard</th>
+              <th>Scope</th>
+              <th>Key Engineering Parameters</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>EN 50367</td>
+              <td>Pantograph–OCS dynamic interface (AC)</td>
+              <td>Mean contact force target <code>Fm = 0.00097·v² + 70 N</code> within <code>±10%</code> tolerance.</td>
+            </tr>
+            <tr>
+              <td>EN 50149</td>
+              <td>European copper &amp; copper-alloy contact wires</td>
+              <td>Common sections: <code>100</code>, <code>107</code>, <code>120</code>, <code>150 mm²</code>; <code>CuAg 0.1</code> up to ~250 km/h, <code>CuMg</code> for higher speeds.</td>
+            </tr>
+            <tr>
+              <td>IEC 62917</td>
+              <td>International grooved contact wires</td>
+              <td>Cross-sections from <code>70</code> to <code>170 mm²</code> with Type A or Type B groove profiles.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>Try the interactive <a href="index.html#calc-force-title">EN 50367 Contact Force Calculator</a> on the home page to compute target force envelopes across speed classes.</p>
+
+      <div class="ref-box">
+        <strong>Original Reference &amp; Full FAQs:</strong>
+        <a href="https://en.chuangwit.com/solution/wire-height-stagger-limits.html">Contact Wire Height and Stagger Limits by Speed Class</a> — published by Henan Chuangwit Railway Equipment Co., Ltd.
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      Railway OCS Engineering Reference · <a href="index.html">Back to Calculators</a>
+    </div>
+  </footer>
+</body>
+</html>

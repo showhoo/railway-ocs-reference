@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creepage Distance vs. Clearance in 25 kV Railway Traction</title>
+  <meta name="description" content="Comparison of creepage distance vs. air clearance, legacy IEC 815:1986 phase-to-phase values, and IEC TS 60815-2 phase-to-earth USCD sizing for 25 kV railway OCS.">
+  <link rel="canonical" href="https://showhoo.github.io/railway-ocs-reference/creepage-distance.html">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">Railway OCS Engineering Reference</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html">Calculators &amp; Index</a>
+        <a href="creepage-distance.html" aria-current="page">Creepage Distance</a>
+        <a href="contact-wire-geometry.html">Height &amp; Stagger</a>
+        <a href="disconnector-maintenance.html">27.5 kV Disconnectors</a>
+        <a href="traction-emc.html">Traction EMC</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">INSULATION COORDINATION · IEC 815 / IEC TS 60815-2</span>
+      <h1>Creepage Distance vs. Clearance in 25 kV Railway Traction</h1>
+      <p class="lead">Why insulator flashovers along polluted rail corridors usually come down to surface leakage path sizing and voltage reference bases rather than air gap clearance.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <article class="article-body">
+      <h2>1. Two Separate Physical Paths</h2>
+      <p>In electrified railway overhead contact systems (OCS), two insulation dimensions are specified independently because they counter different failure mechanisms:</p>
+      <ul>
+        <li><strong>Clearance:</strong> Shortest straight-line distance through air between energized hardware and earthed structures. Governs withstand under lightning and switching overvoltages.</li>
+        <li><strong>Creepage distance:</strong> Shortest path along the insulator surface from live fitting to earthed fitting, tracing every shed contour. Governs leakage current resistance under rain, fog, salt mist, and conductive dust.</li>
+      </ul>
+      <p>Dividing total creepage distance (<code>mm</code>) by the reference voltage (<code>kV</code>) defines <strong>specific creepage distance</strong> (<code>mm/kV</code>).</p>
+
+      <h2>2. Legacy IEC 815:1986 vs. IEC TS 60815-2</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Standard Framework</th>
+              <th>Voltage Basis</th>
+              <th>Nominal Values (Classes I–IV)</th>
+              <th>Notes for 25 kV Traction</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>IEC 815:1986 (Legacy)</td>
+              <td>Phase-to-phase voltage</td>
+              <td>16, 20, 25, 31 mm/kV</td>
+              <td>25 kV railways historically applied 25 mm/kV for polluted sites (Class III).</td>
+            </tr>
+            <tr>
+              <td>IEC TS 60815-2 (Current)</td>
+              <td>Phase-to-earth voltage (USCD)</td>
+              <td>Unified Specific Creepage Distance</td>
+              <td>Single-phase 25 kV AC OCS operates directly phase-to-earth relative to earthed masts.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>3. Diameter Corrections &amp; Practical Benchmark</h2>
+      <p>For large-diameter insulators exceeding <code>500 mm</code>, IEC TS 60815 applies an upward correction of roughly <strong>10% to 20%</strong> to compensate for higher pollution exposure and reduced natural washing.</p>
+      <p>In actual field hardware, a typical <strong>27.5 kV catenary surge arrester (<code>Y5WT-42/120</code>)</strong> manufactured to <code>GB/T 11032</code> provides <strong>1,600 mm</strong> of creepage distance across its sheds.</p>
+
+      <div class="ref-box">
+        <strong>Original Reference &amp; Full FAQs:</strong>
+        <a href="https://en.chuangwit.com/solution/what-is-creepage-distance.html">What Is Creepage Distance: The Number That Sizes Insulators</a> — published by Henan Chuangwit Railway Equipment Co., Ltd.
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      Railway OCS Engineering Reference · <a href="index.html">Back to Calculators</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://showhoo.github.io/railway-ocs-reference/sitemap.xml

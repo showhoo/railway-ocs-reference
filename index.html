@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Railway OCS Engineering Reference &amp; Sizing Calculators</title>
+  <meta name="description" content="Open-access railway overhead contact system (OCS) engineering calculators and reference notes covering EN 50367 contact force, EN 50149 wire sections, IEC TS 60815-2 creepage distance, and 27.5 kV disconnector maintenance.">
+  <link rel="canonical" href="https://showhoo.github.io/railway-ocs-reference/">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">Railway OCS Engineering Reference</a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html" aria-current="page">Calculators &amp; Index</a>
+        <a href="creepage-distance.html">Creepage Distance</a>
+        <a href="contact-wire-geometry.html">Height &amp; Stagger</a>
+        <a href="disconnector-maintenance.html">27.5 kV Disconnectors</a>
+        <a href="traction-emc.html">Traction EMC</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="eyebrow">OPEN ENGINEERING REFERENCE · 25 KV / 27.5 KV OCS</span>
+      <h1>Railway Overhead Contact System Sizing &amp; Standards Reference</h1>
+      <p class="lead">Practical calculators and concise field notes for traction power and catenary engineers working with EN 50367, EN 50149, IEC 62917, IEC TS 60815-2, and EN 50122-1.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <div class="grid-2">
+      <section class="card" aria-labelledby="calc-force-title">
+        <h2 id="calc-force-title">EN 50367 AC Mean Contact Force Calculator</h2>
+        <p class="card-sub">Computes target mean pantograph-to-wire contact force <code>Fm = 0.00097·v² + 70 N</code> and ±10% assessment envelope.</p>
+        <div class="field">
+          <label for="ocs-speed">Design Train Speed v (km/h)</label>
+          <input id="ocs-speed" type="number" min="10" max="400" step="5" value="200">
+        </div>
+        <div class="result-box" aria-live="polite">
+          <div class="result-main" id="force-main">108.8 N</div>
+          <div id="force-range">±10% tolerance band: 97.9 N to 119.7 N</div>
+          <div id="force-alloy" style="margin-top:6px;color:#374151;"></div>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="calc-creep-title">
+        <h2 id="calc-creep-title">IEC 815 / TS 60815-2 Creepage Estimator</h2>
+        <p class="card-sub">Estimates minimum surface creepage length from reference voltage and pollution class (mm/kV).</p>
+        <div class="field">
+          <label for="ins-voltage">Reference Voltage (kV)</label>
+          <input id="ins-voltage" type="number" min="1" max="100" step="0.5" value="25">
+        </div>
+        <div class="field">
+          <label for="ins-specific">Specific Creepage Distance (mm/kV)</label>
+          <input id="ins-specific" type="number" min="10" max="50" step="1" value="25">
+          <div class="presets" aria-label="Pollution class presets">
+            <button type="button" data-specific="16">16 (Class I)</button>
+            <button type="button" data-specific="20">20 (Class II)</button>
+            <button type="button" class="is-active" data-specific="25">25 (Class III)</button>
+            <button type="button" data-specific="31">31 (Class IV)</button>
+          </div>
+        </div>
+        <label class="check-row">
+          <input id="ins-large-diam" type="checkbox">
+          <span>Apply large-diameter insulator correction (&gt;500 mm, +10% to +20%)</span>
+        </label>
+        <div class="result-box" aria-live="polite">
+          <div class="result-main" id="creep-main">625 mm</div>
+          <div id="creep-corr"></div>
+        </div>
+      </section>
+    </div>
+
+    <div class="grid-2">
+      <article class="card">
+        <h2><a href="creepage-distance.html">Creepage Distance vs. Clearance (IEC TS 60815-2)</a></h2>
+        <p class="card-sub">Clarifies why legacy IEC 815:1986 phase-to-phase values (16–31 mm/kV) differ from modern phase-to-earth USCD sizing in 25 kV traction, plus real 27.5 kV arrester benchmarks.</p>
+        <p><a href="creepage-distance.html">Read field note →</a></p>
+      </article>
+
+      <article class="card">
+        <h2><a href="contact-wire-geometry.html">Contact Wire Height &amp; Stagger Limits</a></h2>
+        <p class="card-sub">Summarizes clearance vs. pantograph envelope limits, steady-arm stagger, EN 50149 conductor sections (100–150 mm²), and IEC 62917 Type A/B profiles.</p>
+        <p><a href="contact-wire-geometry.html">Read field note →</a></p>
+      </article>
+
+      <article class="card">
+        <h2><a href="disconnector-maintenance.html">27.5 kV OCS Disconnector Maintenance</a></h2>
+        <p class="card-sub">Three-tier maintenance workflow (Routine Patrol, Scheduled, Condition-Based) covering silver/copper contact cleaning, factory-baseline loop resistance, and interlocks.</p>
+        <p><a href="disconnector-maintenance.html">Read field note →</a></p>
+      </article>
+
+      <article class="card">
+        <h2><a href="traction-emc.html">Traction Interference on Lineside Cables (EMC)</a></h2>
+        <p class="card-sub">Explains inductive, capacitive, and conductive coupling in 25 kV and 2×25 kV autotransformer systems under EN 50122-1 / IEC 62128-1:2013.</p>
+        <p><a href="traction-emc.html">Read field note →</a></p>
+      </article>
+    </div>
+
+    <section class="card">
+      <h2>Source Technical Library &amp; Further Reading</h2>
+      <p>The underlying engineering explanations, equipment datasheets, and full Q&amp;A breakdowns referenced by these notes are published in the <a href="https://en.chuangwit.com/solution/">Henan Chuangwit Railway Equipment OCS Technical Library</a>:</p>
+      <ul>
+        <li><a href="https://en.chuangwit.com/solution/what-is-creepage-distance.html">What Is Creepage Distance: The Number That Sizes Insulators</a></li>
+        <li><a href="https://en.chuangwit.com/solution/wire-height-stagger-limits.html">Contact Wire Height and Stagger Limits by Speed Class</a></li>
+        <li><a href="https://en.chuangwit.com/solution/27-5kv-disconnector-maintenance-guide.html">27.5kV Disconnector Maintenance Guide: Contacts and Loop Resistance</a></li>
+        <li><a href="https://en.chuangwit.com/solution/traction-emc-cables.html">Interference from Traction on Lineside Cables: EMC Essentials</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      Railway OCS Engineering Reference · Open technical notes &amp; MIT-licensed engineering calculators · <a href="sitemap.xml">Sitemap</a>
+    </div>
+  </footer>
+  <script src="assets/calc.js"></script>
+</body>
+</html>
